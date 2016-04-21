@@ -1,7 +1,7 @@
 #Commands
 
 Prefix | Aliases | Command | Arguments
-----------------|--------------|-------
+-------|---------|--------|------|-------
 `!` | `` | `test` | `<string>`
 `!` | `ab` | `antiblock` | `<player>` 
 `!` | `at` | `addtime` | `<amount>` 
